@@ -1,5 +1,3 @@
-# How to Use
-
 ## Command Line Interface
 
 ```
