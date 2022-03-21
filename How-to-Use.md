@@ -13,7 +13,7 @@ Available options:
     --help          Display this help screen.
     --version       Display version information.
 
-Example: fge -i C:/FGU/campaigns/myCampaign -c C:/FGU/campaigns/myCampaign/export.json
+Example: fge -i C:/FGU/campaigns/myCampaign -o C:/FGU/modules/myModule -d C:/FGU -t C:/FGU/campaigns/myCampaign/thumbnail.png -c C:/FGU/campaigns/myCampaign/export.json
 ```
 
 ## Configuration File
@@ -27,13 +27,8 @@ The example file could be used for the 5e ruleset, and shows all possible record
 
 ```javascript
 {
-    // Relative or absolute path to the folder where the mod file will be put
-    // Relative paths are to where the executable is located
-    "outputFolder": "C:/FGU/modules",
     // Module's file name (minus the extension)
     "fileName": "moduleName",
-    // Relative or absolute path to the thumbnail
-    "thumbnail": "",
     // Module name
     "name": "Module_Name",
     // Module display name
@@ -50,9 +45,6 @@ The example file could be used for the 5e ruleset, and shows all possible record
     "anyRuleset": false,
     // Ruleset label for the module.
     "ruleset": "5E",
-    // Relative or absolute path to the folder where the FG data folder is located
-    // This is the folder where campaigns, modules, images, tokens, etc. are located
-    "fgDataFolder": "C:/FGU",
     // Optional. Integration with Ghost Writer extension. This property can be either "gm" or "player"
     // When set, the exporter will remove any content that doesn't match this property. If not set, then all content is exported
     "ghostWriter": "gm",
