@@ -73,6 +73,9 @@ The example file could be used for the 5e ruleset, and shows all possible record
             // Optional. Boolean flag to include the recordtype element in the library entry for this record type
             // Defaults to true
             "includeLibraryRecordType": true,
+            // The fantasy grounds data type that's used for this specific record. Used when the data type is different than the path its stored in.
+            // For example, in 5e, spell records are stored as 'powers'
+            "dataType": "background"
             // Optional. List of record ids to export.
             // If not specified, all records of this type will be exported
             "records": [
@@ -167,6 +170,7 @@ The example file could be used for the 5e ruleset, and shows all possible record
             "recordType": "spell",
             "libraryName": "Spells",
             "referencePath": "spelldata",
+            "dataType": "power" // This is used for transforming read only modules
         },
         {
             // When exporting a read-only module, story templates are located in 'storytemplates' (plural), while in  non-read-only modules they're located in 'storytemplate' (singular).
